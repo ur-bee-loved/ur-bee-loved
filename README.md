@@ -1,6 +1,6 @@
-### ☁️ 🌤️  The weather in Florianópolis is: Light rain
+### ☁️ 🌤️  The weather in Florianópolis is: Broken clouds
 
-- Temperature: 27.01°C (Around 28.47°C on flesh)
-- Relative air humidity: 65%
-- is_rain == true?: 0.43mm. Light rain, it's better than nothing 
-- last updated: 2026-12-27T19:32:49.001916
+- Temperature: 24.57°C (Around 24.88°C on flesh)
+- Relative air humidity: 69%
+- is_rain == true?: 0.0mm. No rain, I'm probably sad.
+- last updated: 2026-12-27T23:38:33.955251
